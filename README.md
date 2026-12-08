@@ -70,7 +70,7 @@ This may allow semantically invalid information to be stored and subsequently di
 
 ### Reproduction Video
 
-[Watch the bug reproduction video](VIDEO_URL_PLACEHOLDER)
+[Watch the bug reproduction video](https://youtu.be/rA2OJAauDq0)
 
 ### Bug Report
 
