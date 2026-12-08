@@ -74,7 +74,7 @@ This may allow semantically invalid information to be stored and subsequently di
 
 ### Bug Report
 
-[Access the complete bug report](docs/bug-report.pdf)
+[Access the complete bug report](docs/BugReportJobsERP.pdf)
 
 ### Test Cases
 
